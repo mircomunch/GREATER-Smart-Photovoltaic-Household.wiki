@@ -1,2 +1,2 @@
 # Architecture
-<img width="80%" alt="Architecture" src="https://github.com/user-attachments/assets/cda6095e-c11d-4a03-bcac-764318bdb015" />
+<img width="80%" alt="Architecture" src="https://github.com/user-attachments/assets/19f16025-7bc7-4b8a-abd2-4912e2ea00e2" />
