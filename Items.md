@@ -31,7 +31,8 @@ Charge Controller specifications</td>
 <td><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image12.jpeg" width="189" /></p>
 <p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image13.jpeg" width="189" /></p></td>
 <td><p>10W, Voc 21V, Isc 0.6 A</p>
-<p>[1]</p></td>
+<p>[1]<a name="d1"></a>
+</p></td>
 </tr>
 <tr class="odd">
 <td>1</td>
