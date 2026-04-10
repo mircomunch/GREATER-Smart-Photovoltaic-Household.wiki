@@ -44,7 +44,7 @@ _Fig.2 Architecture_
 _Fig.3 Closed suitcase_
 
 <img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image4.jpeg" width="514" />
-<a name="fig3"></a>
+<a name="fig4"></a>
 
 _Fig.4 Opened suitcase_
 
