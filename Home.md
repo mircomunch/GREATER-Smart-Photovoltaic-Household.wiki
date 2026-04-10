@@ -1,1 +1,1 @@
-**Smart Photovoltaic Household System**
+Disclaimer, Description
