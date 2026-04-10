@@ -1,6 +1,6 @@
 ## Description
 
-[Items](Items.md) | [Tutorial](Tutorial.md) | [References](References.md)
+[Items](https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/Items) | [Tutorial](https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/Tutorial) | [References](https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References)
 
 This kit replicates a **miniaturized smart photovoltaic household
 system**, integrating power generation, energy management, monitoring,
@@ -92,7 +92,7 @@ cloud platform.
 
 _Fig.6 Devices with labels, top part_
 
-<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image7.png" width="605" />
+<img src="images/image7.png" width="605" />
 <a name="fig7"></a>
 
 _Fig.7 Devices with labels, bottom part_
