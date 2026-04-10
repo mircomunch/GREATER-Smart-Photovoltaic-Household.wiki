@@ -2,7 +2,7 @@
 <img width="60%" alt="DIY logo" src="https://github.com/user-attachments/assets/562f6da8-b1c0-4173-8136-5639f83fda2a" />
 
 ### Pages
-- [Description](Description.md)
+- [Description](wiki/Description.md)
 - [Items](Items.md)
 - [Tutorial](Tutorial.md)
   - [Step 1: Power Connections](Tutorial/Step-1-Power-Connections.md)
