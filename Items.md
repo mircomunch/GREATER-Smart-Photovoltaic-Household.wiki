@@ -31,7 +31,7 @@ Charge Controller specifications</td>
 <td><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image12.jpeg" width="189" /></p>
 <p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image13.jpeg" width="189" /></p></td>
 <td><p>10W, Voc 21V, Isc 0.6 A</p>
-<p><a hfref="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#1">[1]</a></p></td>
+<a href="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#1">[1]</a></td>
 </tr>
 <tr class="odd">
 <td>1</td>
@@ -40,7 +40,7 @@ Charge Controller specifications</td>
 protocol to detect current and voltage</td>
 <td><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image14.jpeg" width="189" /></td>
 <td><p>12V, 10A, with RS485-Modbus communication port</p>
-<p>[2](https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#2)</p></td>
+<a href="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#2">[2]</a></td>
 </tr>
 <tr class="even">
 <td>1</td>
@@ -49,7 +49,7 @@ protocol to detect current and voltage</td>
 Charge Controller specifications</td>
 <td><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image15.jpeg" width="189" /></td>
 <td><p>12V, 1.3Ah</p>
-<p>[3](https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#3)</p></td>
+<a href="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#3">[3]</a></td>
 </tr>
 <tr class="odd">
 <td>1</td>
@@ -57,7 +57,7 @@ Charge Controller specifications</td>
 <td colspan="2">Working voltage according to the battery rated voltage</td>
 <td><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image16.jpeg" width="189" /></td>
 <td><p>600W, 12V, Pure sine wave</p>
-<p>[4](https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#4)</p></td>
+<a href="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#4">[4]</a></td>
 </tr>
 <tr class="even">
 <td>1</td>
@@ -65,7 +65,7 @@ Charge Controller specifications</td>
 <td colspan="2">With digital communication pin, WiFi capability</td>
 <td><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image17.png" width="174" /></td>
 <td><p>ESP32 DevkitC V1</p>
-<p>[5](https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#5)</p></td>
+<a href="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#5">[5]</a></td>
 </tr>
 <tr class="odd">
 <td>1</td>
@@ -79,7 +79,7 @@ Charge Controller specifications</td>
 <td>Max 485 Transceiver</td>
 <td colspan="2">RS485 - TTL converter</td>
 <td><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image19.jpeg" width="151" /></td>
-<td>[6](https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#6)</td>
+<td><a href="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#6">[6]</a></td>
 </tr>
 <tr class="odd">
 <td>1</td>
@@ -88,7 +88,7 @@ Charge Controller specifications</td>
 digital circuit</td>
 <td><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image20.jpeg" width="65" /></td>
 <td><p>10A, 230V, Supply 24V (Range 19V – 26V)</p>
-<p>[7](https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#7)</p></td>
+<a href="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#7">[7]</a></td>
 </tr>
 <tr class="even">
 <td>1</td>
@@ -97,7 +97,7 @@ digital circuit</td>
 relay</td>
 <td><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image21.jpeg" width="189" /></td>
 <td><p>Output 20V</p>
-<p>[8](https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#8)</p></td>
+<a href="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#8">[8]</a></td>
 </tr>
 <tr class="odd">
 <td>1</td>
@@ -105,7 +105,7 @@ relay</td>
 <td colspan="2">AC voltage and current sensor with serial communication port</td>
 <td><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image22.jpeg" width="189" /></td>
 <td><p>JSY-MK-194G,</p>
-<p>2 channel 100A [9](https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#9)</p></td>
+<p>2 channel 100A </p><a href="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#9">[9]</a></td>
 </tr>
 <tr class="even">
 <td>1</td>
