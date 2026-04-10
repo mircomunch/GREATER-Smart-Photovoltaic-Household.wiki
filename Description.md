@@ -1,5 +1,3 @@
-## Description
-
 This kit replicates a **miniaturized smart photovoltaic household
 system**, integrating power generation, energy management, monitoring,
 and control functions into a compact and portable format. It provides a
