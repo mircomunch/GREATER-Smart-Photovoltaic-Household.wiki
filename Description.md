@@ -30,6 +30,9 @@ are shown in the reference design, the system is modular: key components
 such as the PV panel, battery, and inverter may be substituted as long
 as their technical specifications remain compatible with the
 architecture.
+[[wiki/images/image2.png]]
+
+![Architecture](wiki/images/image2.png)
 
 <img src="images/image2.png" width="605" />
 
