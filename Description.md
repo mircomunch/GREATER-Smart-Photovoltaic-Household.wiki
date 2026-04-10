@@ -31,7 +31,7 @@ such as the PV panel, battery, and inverter may be substituted as long
 as their technical specifications remain compatible with the
 architecture.
 
-![Architecture](../blob/master/wiki/images/image2.png)
+![Architecture](../blob/main/wiki/images/image2.png)
 
 <img src="images/image2.png" width="605" />
 
