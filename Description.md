@@ -33,17 +33,17 @@ such as the PV panel, battery, and inverter may be substituted as long
 as their technical specifications remain compatible with the
 architecture.
 
-<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image2.png" width="605" />
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image2.png" width="605" />
 <a name="fig2"></a>
 
 _Fig.2 Architecture_
 
-<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image3.jpeg" width="401" />
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image3.jpeg" width="401" />
 <a name="fig3"></a>
 
 _Fig.3 Closed suitcase_
 
-<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image4.jpeg" width="514" />
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image4.jpeg" width="514" />
 <a name="fig3"></a>
 
 _Fig.4 Opened suitcase_
@@ -86,8 +86,8 @@ cloud platform.
 
 [See the video about the working mode](https://youtu.be/tfOb2_4k6YQ)
 
-<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image5.png" width="298" />
-<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image6.png" width="605" />
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image5.png" width="298" />
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image6.png" width="605" />
 <a name="fig6"></a>
 
 _Fig.6 Devices with labels, top part_
