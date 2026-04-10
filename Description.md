@@ -1,5 +1,7 @@
 ## Description
 
+[Items](Items.md) | [Tutorial](Tutorial.md) | [References](References.md)
+
 This kit replicates a **miniaturized smart photovoltaic household
 system**, integrating power generation, energy management, monitoring,
 and control functions into a compact and portable format. It provides a
@@ -31,19 +33,20 @@ such as the PV panel, battery, and inverter may be substituted as long
 as their technical specifications remain compatible with the
 architecture.
 
-![Architecture](../blob/main/wiki/images/image2.png)
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image2.png" width="605" />
+<a name="fig2"></a>
 
-<img src="images/image2.png" width="605" />
+_Fig.2 Architecture_
 
-Figure – Architecture
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image3.jpeg" width="401" />
+<a name="fig3"></a>
 
-<img src="images/image3.jpeg" width="401" />
+_Fig.3 Closed suitcase_
 
-Figure - Closed suitcase
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image4.jpeg" width="514" />
+<a name="fig3"></a>
 
-<img src="images/image4.jpeg" width="514" />
-
-Figure - Opened suitcase
+_Fig.4 Opened suitcase_
 
 ### Working mode
 
@@ -83,13 +86,16 @@ cloud platform.
 
 [See the video about the working mode](https://youtu.be/tfOb2_4k6YQ)
 
-<img src="images/image5.png" width="298" /><img src="images/image6.png" width="605" />
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image5.png" width="298" />
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image6.png" width="605" />
+<a name="fig6"></a>
 
-Figure – Devices with labels, top part
+_Fig.6 Devices with labels, top part_
 
-<img src="images/image7.png" width="605" />
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image7.png" width="605" />
+<a name="fig7"></a>
 
-Figure - Devices with labels, bottom part
+_Fig.7 Devices with labels, bottom part_
 
 To start the system, the battery must first be connected to both the
 charge controller and the inverter (in the example setup, this is done
@@ -122,15 +128,21 @@ feature development:
 
 - Log
 
-![Home page of Dashboard](/wiki/images/image8.png)
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image8.png" width="605" />
+<a name="fig8"></a>
 
-<img src="images/image9.png" width="605" /><img src="images/image10.png" width="605" />
+_Fig.8 Home page of Dashboard_
 
-Figure - Charts page of Dashboard
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image9.png" width="605" />
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image10.png" width="605" />
+<a name="fig10"></a>
 
-<img src="images/image11.png" width="605" />
+_Fig.10 Charts page of Dashboard_
 
-Figure - Log page of Dashboard
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image11.png" width="605" />
+<a name="fig"></a>
+
+_Fig.11 Log page of Dashboard_
 
 The complete Node-RED application is organized into seven flows:
 
