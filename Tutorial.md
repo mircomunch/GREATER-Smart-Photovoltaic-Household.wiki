@@ -261,34 +261,22 @@ _Fig.7 Enable projects setting_
 
 <table>
 <colgroup>
-<col style="width: 49%" />
-<col style="width: 50%" />
+<col style="width: 48%" />
+<col style="width: 51%" />
 </colgroup>
-<thead>
-<tr class="header">
+
+<tbody>
+<tr class="odd">
 <th><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image36.png" width="283" /></p>
 <p><i>Project startup</i></p></th>
 <th>Select “Clone Repository”</th>
 </tr>
-</thead>
-<tbody>
-</tbody>
-</table>
-
-<table>
-<colgroup>
-<col style="width: 48%" />
-<col style="width: 51%" />
-</colgroup>
-<thead>
-<tr class="header">
+<tr class="even">
 <th><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image37.png" width="283" /></p>
 <p><i>Project username</i></p></th>
 <th>Enter a username and email address. This is only required for Git
 operations; <strong>no GitHub account is needed</strong>.</th>
 </tr>
-</thead>
-<tbody>
 <tr class="odd">
 <td><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image38.png" width="283" /></p>
 <p><i>Project GitHub source code link</i></p></td>
