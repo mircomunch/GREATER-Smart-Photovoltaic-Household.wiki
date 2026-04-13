@@ -2,7 +2,7 @@
 
 [Description](https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/Description) | [Tutorial](https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/Tutorial) | [References](https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References)
 
-Datasheet references in the **Example** column point to the [Datasheet section](References.md#datasheet).
+Datasheet references in the **Example** column point to the [Datasheet section](https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/wiki/References#datasheet).
 
 <table>
 <colgroup>
