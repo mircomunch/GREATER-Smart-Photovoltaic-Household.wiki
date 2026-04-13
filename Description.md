@@ -84,15 +84,17 @@ This architecture allows students to observe real-time data from both DC
 and AC sides of the system while issuing control commands through the
 cloud platform.
 
-[See the video about the working mode](https://youtu.be/tfOb2_4k6YQ)
+[![See the system overview](https://img.youtube.com/vi/tfOb2_4k6YQ/0.jpg)](https://www.youtube.com/watch?v=tfOb2_4k6YQ)
+
 
 <img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image5.png" width="298" />
+
 <img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image6.png" width="605" />
 <a name="fig6"></a>
 
 _Fig.6 Devices with labels, top part_
 
-<img src="images/image7.png" width="605" />
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image7.png" width="605" />
 <a name="fig7"></a>
 
 _Fig.7 Devices with labels, bottom part_
