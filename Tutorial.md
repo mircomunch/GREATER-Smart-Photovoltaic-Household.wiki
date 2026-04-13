@@ -260,10 +260,6 @@ _Fig.7 Enable projects setting_
     you at startup to configure the project:
 
 <table>
-<colgroup>
-<col style="width: 48%" />
-<col style="width: 51%" />
-</colgroup>
 
 <tbody>
 <tr class="odd">
