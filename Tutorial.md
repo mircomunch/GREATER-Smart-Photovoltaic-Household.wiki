@@ -267,15 +267,15 @@ _Fig.7 Enable projects setting_
 
 <tbody>
 <tr class="odd">
-<th><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image36.png" width="283" /></p>
-<p><i>Project startup</i></p></th>
-<th>Select “Clone Repository”</th>
+<td><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image36.png" width="283" /></p>
+<p><i>Project startup</i></p></td>
+<td>Select “Clone Repository”</td>
 </tr>
 <tr class="even">
-<th><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image37.png" width="283" /></p>
-<p><i>Project username</i></p></th>
-<th>Enter a username and email address. This is only required for Git
-operations; <strong>no GitHub account is needed</strong>.</th>
+<td><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image37.png" width="283" /></p>
+<p><i>Project username</i></p></td>
+<td>Enter a username and email address. This is only required for Git
+operations; <strong>no GitHub account is needed</strong>.</td>
 </tr>
 <tr class="odd">
 <td><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image38.png" width="283" /></p>
