@@ -124,7 +124,7 @@ reflected in the firmware.
 
     - inv_power
 
-<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wikiimages/image32.png" width="228" />
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image32.png" width="228" />
 <a name="fig4"></a>
 
 _Fig.4 JSON data format_
@@ -132,7 +132,7 @@ _Fig.4 JSON data format_
 Similarly, commands are also structured as JSON objects, following the
 format shown in [Figure 5](#fig5):
 
-<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wikiimages/image33.png" width="178" />
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image33.png" width="178" />
 <a name="fig5"></a>
 
 _Fig.5 JSON command format_
@@ -143,7 +143,7 @@ _Fig.5 JSON command format_
     \<https_github_link\>.*  
     The firmware consists of three sections, as shown in [Figure 6](#fig6):
 
-<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wikiimages/image34.png" width="189" />
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image34.png" width="189" />
 <a name="fig6"></a>
 
 _Fig.6 Firmware contents_
@@ -251,7 +251,7 @@ _Fig.6 Firmware contents_
     *settings.js* at *C:\Users\\your_user_name\>\\node-red* and modify
     the section shown in [Figure 7](#fig7).
 
-<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wikiimages/image35.png" width="165" />
+<img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image35.png" width="165" />
 <a name="fig7"></a>
 
 _Fig.7 Enable projects setting_
@@ -266,7 +266,7 @@ _Fig.7 Enable projects setting_
 </colgroup>
 <thead>
 <tr class="header">
-<th><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wikiimages/image36.png" width="283" /></p>
+<th><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image36.png" width="283" /></p>
 <p><i>Project startup</i></p></th>
 <th>Select “Clone Repository”</th>
 </tr>
@@ -282,7 +282,7 @@ _Fig.7 Enable projects setting_
 </colgroup>
 <thead>
 <tr class="header">
-<th><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wikiimages/image37.png" width="283" /></p>
+<th><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image37.png" width="283" /></p>
 <p><i>Project username</i></p></th>
 <th>Enter a username and email address. This is only required for Git
 operations; <strong>no GitHub account is needed</strong>.</th>
@@ -290,20 +290,20 @@ operations; <strong>no GitHub account is needed</strong>.</th>
 </thead>
 <tbody>
 <tr class="odd">
-<td><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wikiimages/image38.png" width="283" /></p>
+<td><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image38.png" width="283" /></p>
 <p><i>Project GitHub source code link</i></p></td>
 <td><p>Insert in the “Git repository URL” the Git project url:</p>
 <p>https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household.git</p></td>
 </tr>
 <tr class="even">
-<td><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wikiimages/image39.png" width="283" /></p>
+<td><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image39.png" width="283" /></p>
 <p><i>Package update folder</i></p></td>
 <td>In Menù → Projects → Projects Settings → Settings update the
 package.json path by selecting the one inside the “Node-RED application”
 folder</td>
 </tr>
 <tr class="odd">
-<td><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wikiimages/image40.png" width="283" /></p>
+<td><p><img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image40.png" width="283" /></p>
 <p><i>Project update dependencies</i></p></td>
 <td>In Menù → Projects → Projects Settings → Dependencies install the
 required plugins</td>
