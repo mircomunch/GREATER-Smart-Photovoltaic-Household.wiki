@@ -34,19 +34,19 @@ as their technical specifications remain compatible with the
 architecture.
 
 <img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image2.png" width="605" />
-<a name="fig2"></a>
+<a name="fig1"></a>
 
-_Fig.2 Architecture_
+_Fig.1 Architecture_
 
 <img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image3.jpeg" width="401" />
-<a name="fig3"></a>
+<a name="fig2"></a>
 
-_Fig.3 Closed suitcase_
+_Fig.2 Closed suitcase_
 
 <img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image4.jpeg" width="514" />
-<a name="fig4"></a>
+<a name="fig3"></a>
 
-_Fig.4 Opened suitcase_
+_Fig.3 Opened suitcase_
 
 ### Working mode
 
@@ -88,16 +88,15 @@ cloud platform.
 
 
 <img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image5.png" width="298" />
-
 <img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image6.png" width="605" />
-<a name="fig6"></a>
+<a name="fig4"></a>
 
-_Fig.6 Devices with labels, top part_
+_Fig.4 Devices with labels, top part_
 
 <img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image7.png" width="605" />
-<a name="fig7"></a>
+<a name="fig5"></a>
 
-_Fig.7 Devices with labels, bottom part_
+_Fig.5 Devices with labels, bottom part_
 
 To start the system, the battery must first be connected to both the
 charge controller and the inverter (in the example setup, this is done
@@ -131,20 +130,20 @@ feature development:
 - Log
 
 <img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image8.png" width="605" />
-<a name="fig8"></a>
+<a name="fig6"></a>
 
-_Fig.8 Home page of Dashboard_
+_Fig.6 Home page of Dashboard_
 
 <img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image9.png" width="605" />
 <img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image10.png" width="605" />
-<a name="fig10"></a>
+<a name="fig7"></a>
 
-_Fig.10 Charts page of Dashboard_
+_Fig.7 Charts page of Dashboard_
 
 <img src="https://github.com/mircomunch/GREATER-Smart-Photovoltaic-Household/blob/main/wiki/images/image11.png" width="605" />
-<a name="fig"></a>
+<a name="fig8"></a>
 
-_Fig.11 Log page of Dashboard_
+_Fig.8 Log page of Dashboard_
 
 The complete Node-RED application is organized into seven flows:
 
